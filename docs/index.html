@@ -1,0 +1,426 @@
+<!doctype html>
+<html lang="en" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>RPN 48GX: The HP 48GX Graphing Calculator for iPhone, iPad and Mac</title>
+<meta name="description" content="The classic HP 48GX graphing calculator, emulated down to its Saturn processor and running its own ROM. Plot, solve and program in RPL, print to a paper tape and share programs as .hp files. No ads, no tracking.">
+<meta name="author" content="Jonas Hedberg">
+<meta name="color-scheme" content="dark">
+<meta name="theme-color" content="#09090a">
+<link rel="canonical" href="https://jonashedberg.github.io/RPN48GX/">
+<link rel="icon" type="image/png" sizes="32x32" href="favicon.png">
+<link rel="icon" type="image/png" sizes="192x192" href="assets/img/icons/icon-192.png">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<link rel="manifest" href="site.webmanifest">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="RPN 48GX">
+<meta property="og:title" content="RPN 48GX: The HP 48GX Graphing Calculator for iPhone, iPad and Mac">
+<meta property="og:description" content="The classic HP 48GX graphing calculator, running its own ROM. Plot, solve and program in RPL, and print to an endless paper tape.">
+<meta property="og:url" content="https://jonashedberg.github.io/RPN48GX/">
+<meta property="og:image" content="https://jonashedberg.github.io/RPN48GX/assets/img/og-image.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="RPN 48GX: the HP 48GX calculator with a function plot on its display">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="stylesheet" href="assets/css/style.css">
+<script>document.documentElement.classList.remove("no-js")</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "SoftwareApplication", "name": "RPN 48GX", "applicationCategory": "UtilitiesApplication", "operatingSystem": "iOS 26.6, iPadOS 26.6, macOS 26.6", "description": "The classic HP 48GX graphing calculator, emulated down to its Saturn processor and running its own ROM. Plot, solve and program in RPL, print to a paper tape and share programs as .hp files. No ads, no tracking.", "url": "https://jonashedberg.github.io/RPN48GX/", "image": "https://jonashedberg.github.io/RPN48GX/assets/img/og-image.jpg", "author": {"@type": "Person", "name": "Jonas Hedberg"}, "copyrightHolder": {"@type": "Person", "name": "Jonas Hedberg"}, "copyrightYear": 2026, "inLanguage": "en"}</script>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><symbol id="i-check" viewBox="0 0 24 24"><path d="M20 6 9 17l-5-5"/></symbol><symbol id="i-arrow-right" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></symbol><symbol id="i-menu" viewBox="0 0 24 24"><path d="M4 7h16M4 12h16M4 17h16"/></symbol><symbol id="i-close" viewBox="0 0 24 24"><path d="M18 6 6 18M6 6l12 12"/></symbol><symbol id="i-chevron-left" viewBox="0 0 24 24"><path d="m15 18-6-6 6-6"/></symbol><symbol id="i-chevron-right" viewBox="0 0 24 24"><path d="m9 18 6-6-6-6"/></symbol><symbol id="i-phone" viewBox="0 0 24 24"><rect x="7" y="2" width="10" height="20" rx="2.5"/><path d="M11 18h2"/></symbol><symbol id="i-tablet" viewBox="0 0 24 24"><rect x="4" y="2" width="16" height="20" rx="2.5"/><path d="M11 18h2"/></symbol><symbol id="i-laptop" viewBox="0 0 24 24"><rect x="4" y="4" width="16" height="11" rx="1.5"/><path d="M2 19h20"/></symbol><symbol id="i-shield" viewBox="0 0 24 24"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><path d="m9 12 2 2 4-4"/></symbol><symbol id="i-lock" viewBox="0 0 24 24"><rect x="4" y="11" width="16" height="10" rx="2"/><path d="M8 11V7a4 4 0 0 1 8 0v4"/></symbol><symbol id="i-eye-off" viewBox="0 0 24 24"><path d="M3 3l18 18M10.6 10.6a2 2 0 0 0 2.8 2.8M9.9 5.1A10 10 0 0 1 12 5c5 0 9 4.5 10 7-.4 1-1.2 2.3-2.4 3.6M6.6 6.6C4.4 8 2.8 10 2 12c1 2.5 5 7 10 7 1.7 0 3.3-.5 4.6-1.3"/></symbol><symbol id="i-wifi-off" viewBox="0 0 24 24"><path d="M2 2l20 20M8.5 16.5a5 5 0 0 1 7 0M2 8.8a15 15 0 0 1 4.2-2.7M10.7 5.1A15 15 0 0 1 22 8.8M5 12.9a10 10 0 0 1 5.2-2.8M19 12.9a10 10 0 0 0-2-1.6M12 20h.01"/></symbol><symbol id="i-memory" viewBox="0 0 24 24"><rect x="6" y="6" width="12" height="12" rx="2"/><path d="M9 2v4M15 2v4M9 18v4M15 18v4M2 9h4M2 15h4M18 9h4M18 15h4"/></symbol><symbol id="i-code" viewBox="0 0 24 24"><path d="m8 7-5 5 5 5M16 7l5 5-5 5M14 4l-4 16"/></symbol><symbol id="i-layers" viewBox="0 0 24 24"><path d="m12 2 10 5-10 5L2 7z"/><path d="m2 12 10 5 10-5M2 17l10 5 10-5"/></symbol><symbol id="i-book" viewBox="0 0 24 24"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20V3H6.5A2.5 2.5 0 0 0 4 5.5z"/><path d="M4 19.5A2.5 2.5 0 0 0 6.5 22H20v-5"/></symbol><symbol id="i-keyboard" viewBox="0 0 24 24"><rect x="2" y="5" width="20" height="14" rx="2"/><path d="M6 9h.01M10 9h.01M14 9h.01M18 9h.01M6 13h.01M18 13h.01M10 13h4M7 16h10"/></symbol><symbol id="i-accessibility" viewBox="0 0 24 24"><circle cx="12" cy="4.5" r="1.8"/><path d="M5 8.5l7 1.5 7-1.5M12 10v5l-3 6M12 15l3 6"/></symbol><symbol id="i-hand" viewBox="0 0 24 24"><path d="M8 13V5.5a1.5 1.5 0 0 1 3 0V12M11 11.5v-2a1.5 1.5 0 0 1 3 0V12M14 11a1.5 1.5 0 0 1 3 0v1.5M17 12a1.5 1.5 0 0 1 3 0V16a6 6 0 0 1-6 6h-1.5a6 6 0 0 1-4.6-2.2L5 16.5a1.6 1.6 0 0 1 2.4-2.1L8 15"/></symbol><symbol id="i-calc" viewBox="0 0 24 24"><rect x="4" y="2" width="16" height="20" rx="2"/><rect x="7" y="5" width="10" height="4" rx="1"/><path d="M8 13h.01M12 13h.01M16 13h.01M8 17h.01M12 17h.01M16 17h.01"/></symbol><symbol id="i-info" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><path d="M12 16v-4M12 8h.01"/></symbol><symbol id="i-sparkles" viewBox="0 0 24 24"><path d="M12 3l1.9 5.1L19 10l-5.1 1.9L12 17l-1.9-5.1L5 10l5.1-1.9z"/><path d="M19 3v4M17 5h4M5 17v4M3 19h4"/></symbol><symbol id="i-scale" viewBox="0 0 24 24"><path d="M12 3v18M7 21h10M5 7h14M2 14l3-7 3 7a3 3 0 0 1-6 0zM16 14l3-7 3 7a3 3 0 0 1-6 0z"/></symbol><symbol id="i-clock" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></symbol><symbol id="i-printer" viewBox="0 0 24 24"><path d="M6 9V2h12v7M6 18H4a2 2 0 0 1-2-2v-5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v5a2 2 0 0 1-2 2h-2"/><rect x="6" y="14" width="12" height="8"/></symbol><symbol id="i-download" viewBox="0 0 24 24"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4M7 10l5 5 5-5M12 15V3"/></symbol><symbol id="i-function" viewBox="0 0 24 24"><path d="M14 3h-1a3 3 0 0 0-3 3v12a3 3 0 0 1-3 3H6M6 10h8M15 13l5 6M20 13l-5 6"/></symbol><symbol id="i-chart" viewBox="0 0 24 24"><path d="M3 3v18h18"/><path d="M6 15c2-6 4-8 6-4s4 2 6-6"/></symbol><symbol id="i-target" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><circle cx="12" cy="12" r="6"/><circle cx="12" cy="12" r="2"/></symbol><symbol id="i-grid" viewBox="0 0 24 24"><path d="M7 3H4v18h3M17 3h3v18h-3"/><path d="M9 8h.01M15 8h.01M9 16h.01M15 16h.01M12 12h.01"/></symbol><symbol id="i-book-open" viewBox="0 0 24 24"><path d="M2 4h6a4 4 0 0 1 4 4v13a3 3 0 0 0-3-3H2zM22 4h-6a4 4 0 0 0-4 4v13a3 3 0 0 1 3-3h7z"/></symbol><symbol id="i-file" viewBox="0 0 24 24"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><path d="M14 2v6h6M9 13h6M9 17h6"/></symbol><symbol id="i-cpu" viewBox="0 0 24 24"><rect x="5" y="5" width="14" height="14" rx="2"/><rect x="9" y="9" width="6" height="6"/><path d="M9 2v3M15 2v3M9 19v3M15 19v3M2 9h3M2 15h3M19 9h3M19 15h3"/></symbol><symbol id="i-gauge" viewBox="0 0 24 24"><path d="M12 14l4-4"/><path d="M3.3 19a10 10 0 1 1 17.4 0"/></symbol><symbol id="i-library" viewBox="0 0 24 24"><path d="M4 4v16M8 4v16M12 4l5 16M17 4h3v16h-3"/></symbol></svg>
+<a class="skip-link" href="#main">Skip to content</a>
+<header class="site-header">
+  <nav class="container nav" aria-label="Main">
+    <a class="brand" href="index.html" aria-label="RPN 48GX home">
+      <img src="assets/img/icons/icon-64.png" alt="" width="32" height="32"> RPN 48GX
+    </a>
+    <button class="nav-toggle" aria-expanded="false" aria-controls="nav-links" aria-label="Menu"><svg class="icon" aria-hidden="true"><use href="#i-menu"/></svg></button>
+    <ul class="nav-links" id="nav-links">
+      <li><a href="index.html" aria-current="page">Overview</a></li><li><a href="index.html#features">Features</a></li><li><a href="index.html#platforms">iPhone, iPad &amp; Mac</a></li><li><a href="help.html">Help</a></li><li><a href="support.html">Support</a></li><li><a href="privacy.html">Privacy</a></li>
+    </ul>
+    <div class="nav-cta"><a class="btn btn-store btn-small" href="#download" data-appstore><svg class="icon" aria-hidden="true"><use href="#i-download"/></svg><span><small>Download on the</small><b>App Store</b></span></a></div>
+  </nav>
+</header>
+<main id="main">
+<section class="hero">
+  <div class="container hero-grid">
+    <div class="hero-copy">
+      <div class="hero-models" aria-label="Calculator and ROM">
+        <span class="model-pill gold">HP 48GX</span><span class="model-pill purple">ROM R</span>
+      </div>
+      <h1>The real HP&nbsp;48GX.<br><span class="grad">Running its own ROM.</span></h1>
+      <p class="lead">RPN 48GX is the classic graphing calculator, emulated down to its Saturn processor and running HP's own software, ROM revision R, the last one made. Every command, menu and quirk is the real thing, now on iPhone, iPad and Mac.</p>
+      <div class="hero-actions">
+        <a class="btn btn-store" href="#download" data-appstore><svg class="icon" aria-hidden="true"><use href="#i-download"/></svg><span><small>Download on the</small><b>App Store</b></span></a>
+        <a class="btn btn-ghost" href="#features">See what's inside <svg class="icon" aria-hidden="true"><use href="#i-arrow-right"/></svg></a>
+      </div>
+      <ul class="hero-meta">
+        <li><svg class="icon" aria-hidden="true"><use href="#i-phone"/></svg> iPhone</li>
+        <li><svg class="icon" aria-hidden="true"><use href="#i-tablet"/></svg> iPad</li>
+        <li><svg class="icon" aria-hidden="true"><use href="#i-laptop"/></svg> Mac</li>
+        <li><svg class="icon" aria-hidden="true"><use href="#i-wifi-off"/></svg> Works offline</li>
+        <li><svg class="icon" aria-hidden="true"><use href="#i-shield"/></svg> No data collected</li>
+      </ul>
+    </div>
+    <figure class="hero-visual hero-shot">
+      <div class="frame"><img src="assets/img/shots/iphone-graph.jpg" width="736" height="1600" alt="RPN 48GX on iPhone: a plot of a function with its axes on the display, and the ZOOM, TRACE and FCN menu below it" fetchpriority="high"></div>
+      <figcaption>A function plot on iPhone, with ZOOM, TRACE and the root finder in the menu.</figcaption>
+    </figure>
+  </div>
+</section>
+<section class="section" style="padding-top:0">
+  <div class="container">
+    <div class="stats reveal">
+      <div class="stat"><b>R</b><span>the last ROM revision, built in</span></div>
+      <div class="stat"><b>1993</b><span>the HP 48GX came out</span></div>
+      <div class="stat"><b>256K</b><span>of memory with the RAM card</span></div>
+      <div class="stat"><b>11</b><span>chapters in the User's Guide</span></div>
+      <div class="stat"><b>0</b><span>bytes of your data collected</span></div>
+    </div>
+  </div>
+</section>
+<section class="section section-alt" id="calculator">
+  <div class="container">
+    <div class="split reveal">
+      <div>
+        <span class="eyebrow"><svg class="icon" aria-hidden="true"><use href="#i-cpu"/></svg> The Real Thing</span>
+        <h3>Not a look-alike. The calculator itself.</h3>
+        <p>Other apps imitate the HP 48GX. RPN 48GX emulates its hardware, the Saturn processor and the chips around it, and runs the software HP wrote for it. What the keys do, the menus, the messages and the results are those of the real calculator, because it is the calculator's own code doing the work.</p>
+        <ul class="ticks">
+          <li><svg class="icon" aria-hidden="true"><use href="#i-check"/></svg> ROM revision R is built in: ready the moment you open the app, offline, nothing to download</li>
+          <li><svg class="icon" aria-hidden="true"><use href="#i-check"/></svg> The keyboard, the shifts and the 131 × 64 dot display as on the original</li>
+          <li><svg class="icon" aria-hidden="true"><use href="#i-check"/></svg> The clock, alarms and continuous memory keep running between sessions</li>
+          <li><svg class="icon" aria-hidden="true"><use href="#i-check"/></svg> Original Speed, the real 4 MHz, or as fast as your device allows</li>
+        </ul>
+      </div>
+      <div class="stack-diagram" aria-label="How the app works">
+        <div class="rom"><b>HP 48GX ROM, revision R</b><span>The calculator's own software: every command, menu and application.</span></div>
+        <div class="chips"><b>The emulated HP 48GX</b><span>The Saturn processor, memory, display, keyboard, clock, beeper and infrared port.</span></div>
+        <div><b>Your iPhone, iPad or Mac</b><span>The case and keys on the screen, the paper tape, files and VoiceOver.</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+<section class="section" id="features">
+  <div class="container">
+    <div class="section-head reveal">
+      <span class="eyebrow"><svg class="icon" aria-hidden="true"><use href="#i-sparkles"/></svg> The Whole Calculator</span>
+      <h2>Everything the HP 48GX does.<br>Because it is the HP 48GX.</h2>
+      <p>The stack holds any kind of object: a number, a formula such as <span class="obj">'X*SIN(X)/2'</span>, a matrix, a list or a whole program. Every one of the calculator's applications is there.</p>
+    </div>
+    <div class="features">
+      <div class="feature reveal">
+        <div class="ico"><svg class="icon" aria-hidden="true"><use href="#i-chart"/></svg></div>
+        <h3>Plotting</h3>
+        <p>Function, polar, parametric, conic, statistics and 3D plots. Zoom, trace, and find roots, extrema and areas right on the graph.</p>
+      </div>
+      <div class="feature reveal">
+        <div class="ico"><svg class="icon" aria-hidden="true"><use href="#i-function"/></svg></div>
+        <h3>Symbolic math</h3>
+        <p>Derivatives, integrals, Taylor series, expansion and isolation, with formulas kept as symbols. The EquationWriter shows them as they are written.</p>
+      </div>
+      <div class="feature reveal">
+        <div class="ico"><svg class="icon" aria-hidden="true"><use href="#i-library"/></svg></div>
+        <h3>The Equation Library</h3>
+        <p>Hundreds of engineering equations in fifteen subjects, with the solver, the units and the periodic table, all in the ROM.</p>
+      </div>
+      <div class="feature reveal">
+        <div class="ico"><svg class="icon" aria-hidden="true"><use href="#i-grid"/></svg></div>
+        <h3>Numbers of every kind</h3>
+        <p>Real and complex numbers, vectors and matrices with the MatrixWriter, binary integers, units of measure, statistics, time and alarms.</p>
+      </div>
+      <div class="feature reveal">
+        <div class="ico"><svg class="icon" aria-hidden="true"><use href="#i-layers"/></svg></div>
+        <h3>The RPN stack</h3>
+        <p>An unlimited stack and the interactive stack to look through it. Long calculations need no parentheses and no equals key.</p>
+      </div>
+      <div class="feature reveal">
+        <div class="ico"><svg class="icon" aria-hidden="true"><use href="#i-code"/></svg></div>
+        <h3>RPL programming</h3>
+        <p>The full User RPL language: local variables, branches and loops, error trapping, input forms, custom menus and directories.</p>
+      </div>
+    </div>
+  </div>
+</section>
+<section class="section section-alt" id="more">
+  <div class="container">
+    <div class="section-head reveal">
+      <span class="eyebrow"><svg class="icon" aria-hidden="true"><use href="#i-sparkles"/></svg> More Than the Original</span>
+      <h2>The calculator, with its<br>printer and its computer back.</h2>
+    </div>
+    <div class="split reveal">
+      <div>
+        <span class="chip"><svg class="icon" aria-hidden="true"><use href="#i-printer"/></svg> A Virtual Printer</span>
+        <h3>Print to an endless paper tape.</h3>
+        <p>The HP 48GX was made to print. The app reads the infrared signal the calculator sends to HP's thermal printer, the HP 82240B, and prints it on a paper tape that slides out over the keys, line by line, as it is printed.</p>
+        <ul class="ticks">
+          <li><svg class="icon" aria-hidden="true"><use href="#i-check"/></svg> PR1, PRST, PRVAR, PRLCD and screen prints with ON-MTH, plots and pictures included</li>
+          <li><svg class="icon" aria-hidden="true"><use href="#i-check"/></svg> By infrared, or by wire with flag -34 set</li>
+          <li><svg class="icon" aria-hidden="true"><use href="#i-check"/></svg> Copy or share the tape as text, or paste text back on the command line</li>
+          <li><svg class="icon" aria-hidden="true"><use href="#i-check"/></svg> Swipe down on the display to print the program at hand as a listing</li>
+        </ul>
+      </div>
+      <div class="frame tall"><img src="assets/img/shots/iphone-printed-plot.jpg" alt="The paper tape over the calculator on iPhone, with a printed result and a printed plot" width="736" height="1600" loading="lazy"></div>
+    </div>
+    <div class="split reverse reveal">
+      <div>
+        <span class="chip"><svg class="icon" aria-hidden="true"><use href="#i-file"/></svg> Program Files</span>
+        <h3>Programs in and out as .hp files.</h3>
+        <p>The files the HP&nbsp;48 sent to a computer and took from one work here too. Share a program in the standard text format, or any variable in HP's binary form, byte for byte. Open them from Files, Mail, AirDrop or the web.</p>
+        <ul class="ticks">
+          <li><svg class="icon" aria-hidden="true"><use href="#i-check"/></svg> Text files open in any editor, after the header <span class="obj">%%HP: T(3)A(D)F(.);</span></li>
+          <li><svg class="icon" aria-hidden="true"><use href="#i-check"/></svg> Binary files carry System RPL, machine code, libraries and whole directories</li>
+          <li><svg class="icon" aria-hidden="true"><use href="#i-check"/></svg> Paste a listing from Notes or the web, and the program lands on the stack</li>
+        </ul>
+      </div>
+      <div class="frame tall"><img src="assets/img/shots/iphone-program.jpg" alt="An RPL program on the stack of the HP 48GX, with a formula in level 2" width="736" height="1600" loading="lazy"></div>
+    </div>
+    <div class="split reveal">
+      <div>
+        <span class="chip"><svg class="icon" aria-hidden="true"><use href="#i-function"/></svg> The EquationWriter</span>
+        <h3>Math as it is written.</h3>
+        <p>Build an integral, a fraction or a power the way it looks on paper, then evaluate it, solve it or plot it. The EquationWriter and the MatrixWriter are the HP 48GX's own, key for key.</p>
+        <ul class="ticks">
+          <li><svg class="icon" aria-hidden="true"><use href="#i-check"/></svg> Integrals, derivatives, sums, roots and powers in textbook form</li>
+          <li><svg class="icon" aria-hidden="true"><use href="#i-check"/></svg> Results kept exact as symbols, or turned into numbers with →NUM</li>
+        </ul>
+      </div>
+      <div class="frame tall"><img src="assets/img/shots/iphone-equation-writer.jpg" alt="The EquationWriter showing the integral from 0 to π of X² · SIN(X) dX" width="736" height="1600" loading="lazy"></div>
+    </div>
+    <div class="split reverse reveal">
+      <div>
+        <span class="chip"><svg class="icon" aria-hidden="true"><use href="#i-book-open"/></svg> User's Guide</span>
+        <h3>A complete guide, written for this app.</h3>
+        <p>Eleven chapters take you from the keyboard and the stack to the applications, programming and printing. Worked examples show the keys to press and what the display shows, and every one of them is checked against the calculator.</p>
+        <ul class="ticks">
+          <li><svg class="icon" aria-hidden="true"><use href="#i-check"/></svg> Searchable, with an index and a reference of every key</li>
+          <li><svg class="icon" aria-hidden="true"><use href="#i-check"/></svg> An App Overview of every gesture and setting</li>
+          <li><svg class="icon" aria-hidden="true"><use href="#i-check"/></svg> Tells honestly where the app differs from the calculator</li>
+        </ul>
+      </div>
+      <div class="frame tall"><img src="assets/img/shots/iphone-guide.jpg" alt="The User's Guide on iPhone, open at its table of contents" width="736" height="1600" loading="lazy"></div>
+    </div>
+    <div class="features" style="margin-top:clamp(72px,10vw,120px)">
+      <div class="feature reveal">
+        <div class="ico blue"><svg class="icon" aria-hidden="true"><use href="#i-memory"/></svg></div>
+        <h3>Continuous Memory</h3>
+        <p>The stack, variables, directories, programs, flags, modes and the paper tape are kept between sessions, as on the calculator.</p>
+      </div>
+      <div class="feature reveal">
+        <div class="ico blue"><svg class="icon" aria-hidden="true"><use href="#i-layers"/></svg></div>
+        <h3>A 128K memory card</h3>
+        <p>Put a RAM card in port 1 and merge it, for 256K in all. Taking it out again keeps everything that fits in 128K.</p>
+      </div>
+      <div class="feature reveal">
+        <div class="ico blue"><svg class="icon" aria-hidden="true"><use href="#i-gauge"/></svg></div>
+        <h3>Original Speed, or faster</h3>
+        <p>Programs, plots and the solver run as fast as your device allows, or at the real 4&nbsp;MHz. The clock and alarms keep real time either way.</p>
+      </div>
+      <div class="feature reveal">
+        <div class="ico blue"><svg class="icon" aria-hidden="true"><use href="#i-accessibility"/></svg></div>
+        <h3>Accessible</h3>
+        <p>VoiceOver reads the calculator's display, the keys and the menu labels. Reduce Motion turns off the paper animations.</p>
+      </div>
+      <div class="feature reveal">
+        <div class="ico blue"><svg class="icon" aria-hidden="true"><use href="#i-hand"/></svg></div>
+        <h3>Keys that feel right</h3>
+        <p>Optional haptic feedback and key click. The beeper, BEEP and alarms sound from the speaker, close to the calculator's pitch.</p>
+      </div>
+      <div class="feature reveal">
+        <div class="ico blue"><svg class="icon" aria-hidden="true"><use href="#i-keyboard"/></svg></div>
+        <h3>A keyboard too</h3>
+        <p>On the Mac and on an iPad with a keyboard, type digits, arithmetic, ENTER, the arrows and more on the keys you know.</p>
+      </div>
+    </div>
+  </div>
+</section>
+<section class="section" id="platforms">
+  <div class="container">
+    <div class="section-head reveal">
+      <span class="eyebrow"><svg class="icon" aria-hidden="true"><use href="#i-sparkles"/></svg> iPhone, iPad and Mac</span>
+      <h2>At home on every device.</h2>
+      <p>One app, made for each device: in your pocket, at its real size on iPad, and standing on your Mac's desktop.</p>
+    </div>
+    <div class="platforms">
+      <div class="platform reveal">
+        <div class="ico"><svg class="icon" aria-hidden="true"><use href="#i-phone"/></svg></div>
+        <h3>iPhone</h3>
+        <p class="sub">The whole calculator, in your pocket.</p>
+        <ul class="ticks">
+          <li><svg class="icon" aria-hidden="true"><use href="#i-check"/></svg> The full keyboard on one screen, filling the iPhone from top to bottom</li>
+          <li><svg class="icon" aria-hidden="true"><use href="#i-check"/></svg> Swipe down on the display to print</li>
+          <li><svg class="icon" aria-hidden="true"><use href="#i-check"/></svg> Touch and hold the display for Print, the paper tape and program files</li>
+          <li><svg class="icon" aria-hidden="true"><use href="#i-check"/></svg> Haptic feedback, key click and Keep Screen On</li>
+        </ul>
+      </div>
+      <div class="platform reveal">
+        <div class="ico"><svg class="icon" aria-hidden="true"><use href="#i-tablet"/></svg></div>
+        <h3>iPad</h3>
+        <p class="sub">At its real size, 81 × 180 mm.</p>
+        <ul class="ticks">
+          <li><svg class="icon" aria-hidden="true"><use href="#i-check"/></svg> Full screen, the calculator is shown exactly as large as the real one</li>
+          <li><svg class="icon" aria-hidden="true"><use href="#i-check"/></svg> In a smaller window, it is made smaller to fit</li>
+          <li><svg class="icon" aria-hidden="true"><use href="#i-check"/></svg> A hardware keyboard works the calculator</li>
+          <li><svg class="icon" aria-hidden="true"><use href="#i-check"/></svg> The User's Guide reads like a book on the big screen</li>
+        </ul>
+      </div>
+      <div class="platform reveal">
+        <div class="ico"><svg class="icon" aria-hidden="true"><use href="#i-laptop"/></svg></div>
+        <h3>Mac</h3>
+        <p class="sub">A native Mac app, standing on your desktop.</p>
+        <table class="shortcut-table">
+          <tr><td>Setup</td><td><kbd class="mac">⌘,</kbd></td></tr>
+          <tr><td>Bring back the calculator</td><td><kbd class="mac">⌘0</kbd></td></tr>
+          <tr><td>ENTER, ←, ON</td><td><kbd class="mac">↩</kbd> <kbd class="mac">⌫</kbd> <kbd class="mac">esc</kbd></td></tr>
+          <tr><td>Print, tape, files</td><td>Control-click the display</td></tr>
+          <tr><td>An ordinary window</td><td>View › Window Frame</td></tr>
+        </table>
+      </div>
+    </div>
+    <figure class="mac-shot reveal" data-gallery>
+      <button class="frame frame-btn mac" data-full="assets/img/shots/mac-graph.jpg" data-caption="On the Mac: the calculator standing on the desktop by itself, with a function plot"><img src="assets/img/shots/mac-graph-sm.jpg" alt="RPN 48GX on the Mac: the calculator standing on the desktop without a window frame, with a function plot on its display" width="800" height="500" loading="lazy"></button>
+      <figcaption><strong>On the Mac</strong> Without a frame, the calculator stands on the desktop by itself, at its own size. Drag the case to move it, or turn on Window Frame for an ordinary window that can be resized and made full screen.</figcaption>
+    </figure>
+  </div>
+</section>
+<section class="section section-alt" id="gallery">
+  <div class="container">
+    <div class="section-head reveal">
+      <span class="eyebrow"><svg class="icon" aria-hidden="true"><use href="#i-sparkles"/></svg> Screenshots</span>
+      <h2>Take a closer look.</h2>
+    </div>
+    <div class="tabs-wrap">
+      <div class="tabs" role="tablist" aria-label="Device">
+        <button role="tab" id="tab-iphone" aria-controls="g-iphone" aria-selected="true"><svg class="icon" aria-hidden="true"><use href="#i-phone"/></svg> iPhone</button>
+        <button role="tab" id="tab-ipad" aria-controls="g-ipad" aria-selected="false" tabindex="-1"><svg class="icon" aria-hidden="true"><use href="#i-tablet"/></svg> iPad</button>
+        <button role="tab" id="tab-mac" aria-controls="g-mac" aria-selected="false" tabindex="-1"><svg class="icon" aria-hidden="true"><use href="#i-laptop"/></svg> Mac</button>
+      </div>
+    </div>
+<div role="tabpanel" id="g-iphone" aria-labelledby="tab-iphone" data-gallery><div class="gallery row-portrait"><button class="shot" style="--ar:1320/2868" data-full="assets/img/shots/iphone-graph.jpg" data-caption="A function plot, with ZOOM, TRACE and FCN in the menu"><img src="assets/img/shots/iphone-graph-sm.jpg" alt="A function plot, with ZOOM, TRACE and FCN in the menu" loading="lazy"><span class="cap">Plotting</span></button><button class="shot" style="--ar:1320/2868" data-full="assets/img/shots/iphone-printed-plot.jpg" data-caption="The paper tape, with a printed result and a printed plot"><img src="assets/img/shots/iphone-printed-plot-sm.jpg" alt="The paper tape, with a printed result and a printed plot" loading="lazy"><span class="cap">Paper tape</span></button><button class="shot" style="--ar:1320/2868" data-full="assets/img/shots/iphone-program.jpg" data-caption="An RPL program on the stack"><img src="assets/img/shots/iphone-program-sm.jpg" alt="An RPL program on the stack" loading="lazy"><span class="cap">RPL programs</span></button><button class="shot" style="--ar:1320/2868" data-full="assets/img/shots/iphone-stack.jpg" data-caption="A complex number, a matrix and a symbolic derivative on the stack"><img src="assets/img/shots/iphone-stack-sm.jpg" alt="A complex number, a matrix and a symbolic derivative on the stack" loading="lazy"><span class="cap">The stack</span></button><button class="shot" style="--ar:1320/2868" data-full="assets/img/shots/iphone-plot-form.jpg" data-caption="The PLOT input form"><img src="assets/img/shots/iphone-plot-form-sm.jpg" alt="The PLOT input form" loading="lazy"><span class="cap">The PLOT form</span></button><button class="shot" style="--ar:1320/2868" data-full="assets/img/shots/iphone-equation-library.jpg" data-caption="The Equation Library"><img src="assets/img/shots/iphone-equation-library-sm.jpg" alt="The Equation Library" loading="lazy"><span class="cap">Equation Library</span></button><button class="shot" style="--ar:1320/2868" data-full="assets/img/shots/iphone-equation-writer.jpg" data-caption="An integral in the EquationWriter"><img src="assets/img/shots/iphone-equation-writer-sm.jpg" alt="An integral in the EquationWriter" loading="lazy"><span class="cap">EquationWriter</span></button><button class="shot" style="--ar:1320/2868" data-full="assets/img/shots/iphone-guide.jpg" data-caption="The User's Guide"><img src="assets/img/shots/iphone-guide-sm.jpg" alt="The User's Guide" loading="lazy"><span class="cap">User's Guide</span></button><button class="shot" style="--ar:1320/2868" data-full="assets/img/shots/iphone-settings.jpg" data-caption="Settings: the memory card, speed and the printer"><img src="assets/img/shots/iphone-settings-sm.jpg" alt="Settings: the memory card, speed and the printer" loading="lazy"><span class="cap">Settings</span></button><button class="shot" style="--ar:1320/2868" data-full="assets/img/shots/iphone-overview.jpg" data-caption="The App Overview"><img src="assets/img/shots/iphone-overview-sm.jpg" alt="The App Overview" loading="lazy"><span class="cap">App Overview</span></button></div></div>
+<div role="tabpanel" id="g-ipad" aria-labelledby="tab-ipad" data-gallery hidden><div class="gallery row-portrait"><button class="shot" style="--ar:2064/2752" data-full="assets/img/shots/ipad-graph.jpg" data-caption="iPad: the calculator at its real size, with a function plot"><img src="assets/img/shots/ipad-graph-sm.jpg" alt="iPad: the calculator at its real size, with a function plot" loading="lazy"><span class="cap">Plotting</span></button><button class="shot" style="--ar:2064/2752" data-full="assets/img/shots/ipad-printed-plot.jpg" data-caption="iPad: the paper tape with a printed plot"><img src="assets/img/shots/ipad-printed-plot-sm.jpg" alt="iPad: the paper tape with a printed plot" loading="lazy"><span class="cap">Paper tape</span></button><button class="shot" style="--ar:2064/2752" data-full="assets/img/shots/ipad-program.jpg" data-caption="iPad: an RPL program on the stack"><img src="assets/img/shots/ipad-program-sm.jpg" alt="iPad: an RPL program on the stack" loading="lazy"><span class="cap">RPL programs</span></button><button class="shot" style="--ar:2064/2752" data-full="assets/img/shots/ipad-stack.jpg" data-caption="iPad: a complex number, a matrix and a derivative"><img src="assets/img/shots/ipad-stack-sm.jpg" alt="iPad: a complex number, a matrix and a derivative" loading="lazy"><span class="cap">The stack</span></button><button class="shot" style="--ar:2064/2752" data-full="assets/img/shots/ipad-plot-form.jpg" data-caption="iPad: the PLOT input form"><img src="assets/img/shots/ipad-plot-form-sm.jpg" alt="iPad: the PLOT input form" loading="lazy"><span class="cap">The PLOT form</span></button><button class="shot" style="--ar:2064/2752" data-full="assets/img/shots/ipad-equation-library.jpg" data-caption="iPad: the Equation Library"><img src="assets/img/shots/ipad-equation-library-sm.jpg" alt="iPad: the Equation Library" loading="lazy"><span class="cap">Equation Library</span></button><button class="shot" style="--ar:2064/2752" data-full="assets/img/shots/ipad-equation-writer.jpg" data-caption="iPad: the EquationWriter"><img src="assets/img/shots/ipad-equation-writer-sm.jpg" alt="iPad: the EquationWriter" loading="lazy"><span class="cap">EquationWriter</span></button><button class="shot" style="--ar:2064/2752" data-full="assets/img/shots/ipad-guide.jpg" data-caption="iPad: the User's Guide"><img src="assets/img/shots/ipad-guide-sm.jpg" alt="iPad: the User's Guide" loading="lazy"><span class="cap">User's Guide</span></button><button class="shot" style="--ar:2064/2752" data-full="assets/img/shots/ipad-settings.jpg" data-caption="iPad: Settings"><img src="assets/img/shots/ipad-settings-sm.jpg" alt="iPad: Settings" loading="lazy"><span class="cap">Settings</span></button><button class="shot" style="--ar:2064/2752" data-full="assets/img/shots/ipad-overview.jpg" data-caption="iPad: the App Overview"><img src="assets/img/shots/ipad-overview-sm.jpg" alt="iPad: the App Overview" loading="lazy"><span class="cap">App Overview</span></button></div></div>
+<div role="tabpanel" id="g-mac" aria-labelledby="tab-mac" data-gallery hidden><div class="gallery"><button class="shot" style="--ar:2880/1800" data-full="assets/img/shots/mac-graph.jpg" data-caption="Mac: A function plot, the calculator standing on the desktop"><img src="assets/img/shots/mac-graph-sm.jpg" alt="Mac: A function plot, the calculator standing on the desktop" loading="lazy"><span class="cap">Plotting</span></button><button class="shot" style="--ar:2880/1800" data-full="assets/img/shots/mac-stack.jpg" data-caption="Mac: A complex number, a matrix and a symbolic derivative on the stack"><img src="assets/img/shots/mac-stack-sm.jpg" alt="Mac: A complex number, a matrix and a symbolic derivative on the stack" loading="lazy"><span class="cap">The stack</span></button><button class="shot" style="--ar:2880/1800" data-full="assets/img/shots/mac-plot-form.jpg" data-caption="Mac: The PLOT input form"><img src="assets/img/shots/mac-plot-form-sm.jpg" alt="Mac: The PLOT input form" loading="lazy"><span class="cap">The PLOT form</span></button><button class="shot" style="--ar:2880/1800" data-full="assets/img/shots/mac-equation-library.jpg" data-caption="Mac: The Equation Library"><img src="assets/img/shots/mac-equation-library-sm.jpg" alt="Mac: The Equation Library" loading="lazy"><span class="cap">Equation Library</span></button><button class="shot" style="--ar:2880/1800" data-full="assets/img/shots/mac-equation-writer.jpg" data-caption="Mac: An integral in the EquationWriter"><img src="assets/img/shots/mac-equation-writer-sm.jpg" alt="Mac: An integral in the EquationWriter" loading="lazy"><span class="cap">EquationWriter</span></button></div></div>
+  </div>
+</section>
+<section class="section">
+  <div class="container">
+    <div class="privacy-band reveal">
+      <div class="shield"><svg class="icon" aria-hidden="true"><use href="#i-shield"/></svg></div>
+      <div>
+        <h2>Private by design.</h2>
+        <p>No account, no ads, no analytics and no tracking. RPN 48GX collects no data and never connects to the internet. What you calculate stays on your device.</p>
+        <ul>
+          <li class="chip"><svg class="icon" aria-hidden="true"><use href="#i-eye-off"/></svg> No tracking</li>
+          <li class="chip"><svg class="icon" aria-hidden="true"><use href="#i-wifi-off"/></svg> Works offline</li>
+          <li class="chip"><svg class="icon" aria-hidden="true"><use href="#i-lock"/></svg> Data Not Collected</li>
+        </ul>
+      </div>
+      <a class="btn btn-ghost" href="privacy.html">Privacy Policy <svg class="icon" aria-hidden="true"><use href="#i-arrow-right"/></svg></a>
+    </div>
+  </div>
+</section>
+<section class="section section-alt" id="about">
+  <div class="container heritage">
+    <div class="reveal">
+      <span class="eyebrow"><svg class="icon" aria-hidden="true"><use href="#i-clock"/></svg> Heritage</span>
+      <h2>RPN and the HP 48GX.</h2>
+      <p class="lead"><strong>RPN</strong> stands for Reverse Polish Notation: you key in the numbers first and then the operation, <kbd class="k">3</kbd> <kbd class="k">ENTER</kbd> <kbd class="k">4</kbd> <kbd class="k">+</kbd>. No parentheses, no equals key.</p>
+      <p>The HP 48GX speaks <strong>RPL</strong>, HP's language built on that idea. Its stack has no fixed size and holds any kind of object, from numbers and formulas to lists, matrices, units, pictures and programs. Many engineers and students used one for decades, and many still do.</p>
+      <ol class="timeline" style="margin-top:28px">
+        <li><b>1920s</b><span>Jan Łukasiewicz shows that formulas can be written without parentheses.</span></li>
+        <li><b>1968–1972</b><span>HP builds RPN into the HP 9100A and the HP-35 pocket calculator.</span></li>
+        <li><b>1990</b><span>The HP 48SX: a graphing RPL calculator with plug-in cards and infrared.</span></li>
+        <li><b>1993</b><span>The HP 48GX follows, with 128K of memory, input forms and the Equation Library.</span></li>
+        <li><b>2026</b><span>RPN 48GX brings it, ROM and all, to iPhone, iPad and Mac.</span></li>
+      </ol>
+    </div>
+    <div>
+      <span class="eyebrow"><svg class="icon" aria-hidden="true"><use href="#i-scale"/></svg> How It Works</span>
+      <h2>An emulator, done properly.</h2>
+      <div class="callout">
+        <svg class="icon" aria-hidden="true"><use href="#i-cpu"/></svg>
+        <div>
+          <h4>HP's ROM on emulated hardware</h4>
+          <p>The app emulates the hardware of the HP 48GX and runs the calculator's own ROM, revision R. The ROM is HP's software. It is included with the app under the distribution permission HP gave for it, referenced in Setup › Licenses (Jean-Yves Avenard, Hewlett-Packard ACO, comp.sys.hp48, 15 December 2000).</p>
+          <p>The emulator, the case and keys on the screen, the paper tape and the User's Guide were made for this app. The guide is original text, not a copy of any HP manual.</p>
+        </div>
+      </div>
+      <div class="callout legal" id="disclaimer">
+        <svg class="icon" aria-hidden="true"><use href="#i-info"/></svg>
+        <div>
+          <h4>Disclaimer and trademarks</h4>
+          <p>RPN 48GX is an independent app. It is not made, sponsored, endorsed or approved by HP Inc., Hewlett Packard Enterprise or any of their affiliates, and it is not an official HP product.</p>
+          <p>HP, Hewlett-Packard and HP 48GX are trademarks of HP Inc. or its affiliates. All other trademarks are the property of their respective owners. The model name is used only to say which calculator the app recreates.</p>
+          <p>The app is provided as is, without warranty of any kind. Check important results by other means before relying on them for financial, engineering or other important decisions.</p>
+          <p>© 2026 Jonas Hedberg. All rights reserved.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+<section class="section" id="download">
+  <div class="container">
+    <div class="cta reveal">
+      <img src="assets/img/icons/icon-512.png" alt="RPN 48GX app icon" width="112" height="112">
+      <h2>Turn it on.</h2>
+      <p>The HP 48GX, for iPhone, iPad and Mac. Requires iOS&nbsp;26.6, iPadOS&nbsp;26.6 or macOS&nbsp;26.6 or later. The app and its User's Guide are in English.</p>
+      <div class="actions">
+        <a class="btn btn-store" href="#download" data-appstore><svg class="icon" aria-hidden="true"><use href="#i-download"/></svg><span><small>Download on the</small><b>App Store</b></span></a>
+        <a class="btn btn-ghost" href="help.html">Read the Help <svg class="icon" aria-hidden="true"><use href="#i-book"/></svg></a>
+      </div>
+    </div>
+  </div>
+</section>
+</main>
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <a class="brand" href="index.html"><img src="assets/img/icons/icon-64.png" alt="" width="32" height="32"> RPN 48GX</a>
+        <p>The HP 48GX graphing calculator, running its own ROM on iPhone, iPad and Mac.</p>
+      </div>
+      <div>
+        <h2>App</h2>
+        <ul>
+          <li><a href="index.html#features">Features</a></li>
+          <li><a href="index.html#calculator">The Real Thing</a></li>
+          <li><a href="index.html#platforms">iPhone, iPad &amp; Mac</a></li>
+          <li><a href="index.html#gallery">Screenshots</a></li>
+        </ul>
+      </div>
+      <div>
+        <h2>Help</h2>
+        <ul>
+          <li><a href="help.html">Help Center</a></li>
+          <li><a href="help.html#getting-started">Getting Started</a></li>
+          <li><a href="help.html?platform=mac#mac">On the Mac</a></li>
+          <li><a href="help.html#faq">FAQ</a></li>
+        </ul>
+      </div>
+      <div>
+        <h2>Support</h2>
+        <ul>
+          <li><a href="support.html">Get Support</a></li>
+          <li><a href="https://github.com/JonasHedberg/RPN48GX-iOS/issues/new" rel="noopener">Report a Bug</a></li>
+          <li><a href="https://github.com/JonasHedberg/RPN48GX-iOS/issues/new" rel="noopener">Request a Feature</a></li>
+          <li><a href="privacy.html">Privacy Policy</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-legal">
+      <p>© 2026 Jonas Hedberg. All rights reserved.</p>
+      <p>RPN 48GX is an independent app that emulates the HP 48GX and runs its ROM, which is HP's software. It is not made, sponsored, endorsed or approved by HP Inc., Hewlett Packard Enterprise or any of their affiliates. HP, Hewlett-Packard and HP 48GX are trademarks of HP Inc. or its affiliates, used here only to say which calculator the app recreates. <a href="index.html#about">Read the full notice</a>.</p>
+      <p>Apple, iPhone, iPad, Mac, macOS and App Store are trademarks of Apple Inc., registered in the U.S. and other countries.</p>
+    </div>
+  </div>
+</footer>
+<dialog class="lightbox" id="lightbox" aria-label="Screenshot viewer">
+  <div class="stage"><img alt=""></div>
+  <p class="lb-cap"></p>
+  <button class="lb-btn lb-close" aria-label="Close"><svg class="icon" aria-hidden="true"><use href="#i-close"/></svg></button>
+  <button class="lb-btn lb-prev" aria-label="Previous"><svg class="icon" aria-hidden="true"><use href="#i-chevron-left"/></svg></button>
+  <button class="lb-btn lb-next" aria-label="Next"><svg class="icon" aria-hidden="true"><use href="#i-chevron-right"/></svg></button>
+</dialog>
+<script src="assets/js/site.js?v=20261229" defer></script>
+</body>
+</html>
