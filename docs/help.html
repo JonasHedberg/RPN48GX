@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Help: RPN 48GX</title>
-<meta name="description" content="How to use RPN 48GX on iPhone, iPad and Mac: Setup, the keyboard and shift keys, gestures, the paper tape, .hp program files, the memory card, settings, reset and answers to common questions.">
+<meta name="description" content="How to use RPN 48GX on iPhone, iPad and Mac: Setup, the keyboard and shift keys, gestures, the paper tape, .hp48 program files, the memory card, settings, reset and answers to common questions.">
 <meta name="author" content="Jonas Hedberg">
 <meta name="color-scheme" content="dark">
 <meta name="theme-color" content="#09090a">
@@ -182,7 +182,7 @@
             <tr><td>Quit</td><td><kbd class="mac">⌘W</kbd> <kbd class="mac">⌘Q</kbd></td><td class="wrap">Without a frame, ⌘W quits the app. In a frame it closes the window. The calculator's memory is saved.</td></tr>
           </tbody>
         </table></div>
-        <p>Double-click an .hp file in the Finder to open it in the calculator.</p>
+        <p>Double-click a .hp48 file in the Finder to open it in the calculator.</p>
       </section>
       <section id="keyboard">
         <h2><span class="num"><span class="only-ios">06</span><span class="only-mac">07</span></span> Using a Keyboard</h2>
@@ -217,7 +217,7 @@
       </section>
       <section id="files">
         <h2><span class="num"><span class="only-ios">08</span><span class="only-mac">09</span></span> Program Files</h2>
-        <p>Programs and other objects go in and out of the app as <strong>.hp files</strong>, the files the HP 48 sends to a computer and takes from one. <span class="only-ios">Touch and hold</span><span class="only-mac">Control-click</span> the display and choose <strong>Share Program…</strong> or <strong>Open Program…</strong>.</p>
+        <p>Programs and other objects go in and out of the app as <strong>.hp48 files</strong>, the files the HP 48 sends to a computer and takes from one. <span class="only-ios">Touch and hold</span><span class="only-mac">Control-click</span> the display and choose <strong>Share Program…</strong> or <strong>Open Program…</strong>.</p>
         <div class="table-wrap"><table class="table">
           <thead><tr><th>Format</th><th>What it holds</th></tr></thead>
           <tbody>
@@ -227,9 +227,9 @@
         </table></div>
         <ul>
           <li><strong>Share Program…</strong> lists what is stored in the current directory. Choose Text to send a program as text, or Binary to send any variable in binary form.</li>
-          <li><strong>Open Program…</strong> reads both kinds. <span class="only-ios">You can also open an .hp file from Files, Mail, AirDrop or the web.</span><span class="only-mac">You can also double-click an .hp file in the Finder.</span></li>
-          <li><strong>Libraries</strong> come in HP's binary form, with names ending in .hp or .lib. Opening one puts the library on level 2, with the name of the file above it. Drop the name, store the library in port 0 with <kbd class="k">0</kbd> <kbd class="k">STO</kbd>, then press ON and C together for a warm start, which attaches it.</li>
-          <li><strong>From VS Code.</strong> The <a href="vscode.html">RPN 48GX extension for VS Code</a> writes .hp48a (text) and .hp48b (binary) files. The app reads both; give the file the ending .hp so that it can be chosen and opened.</li>
+          <li><strong>Open Program…</strong> reads both kinds. <span class="only-ios">You can also open a .hp48 file from Files, Mail, AirDrop or the web.</span><span class="only-mac">You can also double-click a .hp48 file in the Finder.</span></li>
+          <li><strong>Libraries</strong> come in HP's binary form, with names ending in .hp48 or .lib. Opening one puts the library on level 2, with the name of the file above it. Drop the name, store the library in port 0 with <kbd class="k">0</kbd> <kbd class="k">STO</kbd>, then press ON and C together for a warm start, which attaches it.</li>
+          <li><strong>From VS Code.</strong> The <a href="vscode.html">RPN 48GX extension for VS Code</a> writes .hp48 files, in text or binary, which the app opens as they are. <span class="only-mac">On the Mac it can also run a program in the app directly; see <a href="#vscode">Visual Studio Code</a>.</span></li>
         </ul>
       </section>
       <section id="settings">
@@ -245,6 +245,7 @@
             <tr><td>Enable Printer</td><td class="wrap">Puts the printer in range, so that what the calculator prints comes out on the paper tape.</td></tr>
             <tr class="only-mac"><td>Window Frame</td><td class="wrap">Puts the calculator in an ordinary window with a title bar. Without it, the calculator stands on the desktop by itself.</td></tr>
             <tr><td>Keep Screen On</td><td class="wrap">Stops the screen from dimming and locking while the app is open, as during a long-running program.</td></tr>
+            <tr class="only-mac" id="vscode"><td>Visual Studio Code</td><td class="wrap">Under Development. Lets the <a href="vscode.html">RPN 48GX extension for VS Code</a> on this Mac send programs to the calculator, run them and read the stack. Programs are tried on a copy of the calculator, so what it holds only changes when an object is stored. Copy the token shown and give it to VS Code once; <strong>New Token</strong> shuts out the old one. Off at first, and only programs on this Mac can connect.</td></tr>
           </tbody>
         </table></div>
       </section>
@@ -260,7 +261,7 @@
         </ul>
         <div class="callout warn">
           <svg class="icon" aria-hidden="true"><use href="#i-alert"/></svg>
-          <div><p>Clear All Memory cannot be undone. Share programs you want to keep as .hp files first.</p></div>
+          <div><p>Clear All Memory cannot be undone. Share programs you want to keep as .hp48 files first.</p></div>
         </div>
       </section>
       <section id="guide">
@@ -295,7 +296,7 @@
         <p>The app runs the calculator's own ROM, so it calculates, draws and programs as the HP 48GX does. Its hardware is emulated, and some of it is not there:</p>
         <ul>
           <li><strong>The beeper.</strong> BEEP, error beeps and alarms sound from the device's speaker, close to the calculator's pitch.<span class="only-ios"> They are silent in silent mode.</span> Flags -56 and -57 turn them off, as on the calculator.</li>
-          <li><strong>No transfer.</strong> Infrared and the serial port can't reach another calculator or a computer, so SEND, RECV, KGET, the I/O server and backups to a computer don't work. .hp files take their place, and what is printed comes out on the paper tape.</li>
+          <li><strong>No transfer.</strong> Infrared and the serial port can't reach another calculator or a computer, so SEND, RECV, KGET, the I/O server and backups to a computer don't work. .hp48 files take their place, and what is printed comes out on the paper tape.</li>
           <li><strong>One card.</strong> A 128K RAM card can be put in port 1 and is always merged. There is no card in port 2 and no ROM card; libraries are opened from files instead.</li>
           <li><strong>Speed.</strong> Programs, plots and the solver usually run many times faster than on the real calculator, unless Original Speed is on.</li>
           <li><strong>Battery.</strong> The battery is always good; the low-battery warnings never appear.</li>
@@ -327,15 +328,15 @@
           </details>
           <details>
             <summary>How do I move a program to or from a real HP 48?</summary>
-            <div class="answer"><p>Share it as an .hp file and send it to your computer, then use your usual transfer program to send it to the calculator. Files received from a calculator can be opened in the app the same way. See <a href="#files">Program Files</a>.</p></div>
+            <div class="answer"><p>Share it as a .hp48 file and send it to your computer, then use your usual transfer program to send it to the calculator. Files received from a calculator can be opened in the app the same way. See <a href="#files">Program Files</a>.</p></div>
           </details>
           <details>
             <summary>How do I add a library?</summary>
-            <div class="answer"><p>Open its .hp or .lib file with Open Program…, drop the file name, store the library with <kbd class="k">0</kbd> <kbd class="k">STO</kbd> and do a warm start with ON and C. See <a href="#files">Program Files</a>.</p></div>
+            <div class="answer"><p>Open its .hp48 or .lib file with Open Program…, drop the file name, store the library with <kbd class="k">0</kbd> <kbd class="k">STO</kbd> and do a warm start with ON and C. See <a href="#files">Program Files</a>.</p></div>
           </details>
           <details>
             <summary>Can I write programs on my computer?</summary>
-            <div class="answer"><p>Yes. <a href="vscode.html">RPN 48GX for VS Code</a> is a free extension for User RPL, System RPL and Saturn assembly. Build an ASCII or binary transfer file, give it the ending .hp, and open it in the app. See <a href="#files">Program Files</a>.</p></div>
+            <div class="answer"><p>Yes. <a href="vscode.html">RPN 48GX for VS Code</a> is a free extension for User RPL, System RPL and Saturn assembly. Build an ASCII or binary .hp48 file and open it in the app. On the Mac, the extension can also run a program in the app and show the stack it leaves<span class="only-mac">; see <a href="#vscode">Visual Studio Code</a></span>.</p></div>
           </details>
           <details>
             <summary>Is there a version in another language?</summary>
